@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coffee Shop Menu</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Open Sans', sans-serif;
+            background: #4b2e0c;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #3b2617;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+            position: relative;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        header h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 3rem;
+            margin: 0;
+            color: #ffb347;
+            text-shadow: 0 0 5px #ffb347;
+        }
+
+        header p {
+            font-style: italic;
+            color: #d2b48c;
+            max-width: 550px;
+            margin: 0.5rem auto 2rem auto;
+        }
+
+        .menu-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .menu-category {
+            background: #532e00;
+            border-radius: 10px;
+            padding: 1rem 1.5rem;
+            flex: 1 1 250px;
+            box-shadow: inset 0 0 15px #7d5314;
+        }
+
+        .menu-category h2 {
+            font-family: 'Pacifico', cursive;
+            font-size: 1.8rem;
+            color: #f4a261;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .menu-item {
+            margin-bottom: 1.2rem;
+            border-bottom: 1px solid #8a5e00;
+            padding-bottom: 0.5rem;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .item-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+            color: #ffd966;
+        }
+
+        .item-desc {
+            font-size: 0.85rem;
+            color: #d9b382;
+            margin-bottom: 0.25rem;
+        }
+
+        .item-price {
+            font-weight: 700;
+            color: #f4a261;
+        }
+
+        .images-section {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .images-section img {
+            max-width: 150px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        /* Responsive */
+        @media (max-width: 650px){
+            .menu-section {
+                flex-direction: column;
+                align-items: center;
+            }
+            .images-section {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MENU CARD</h1>
+            <h2 style="color:#ffb347; font-family: 'Pacifico', cursive;">Coffee Shop</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </header>
+
+        <section class="menu-section">
+            <div class="menu-category">
+                <h2>Hot Coffee</h2>
+                <div class="menu-item">
+                    <div class="item-name">Espresso</div>
+                    <div class="item-desc">Strong and bold flavor</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Cappuccino</div>
+                    <div class="item-desc">Espresso with steamed milk foam</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Latte</div>
+                    <div class="item-desc">Espresso with lots of steamed milk</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Mocha</div>
+                    <div class="item-desc">Coffee with chocolate and milk</div>
+                    <div class="item-price">$15</div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h2>Black Coffee</h2>
+                <div class="menu-item">
+                    <div class="item-name">Americano</div>
+                    <div class="item-desc">Espresso with hot water</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Drip Coffee</div>
+                    <div class="item-desc">Slow brewed classic coffee</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">French Press</div>
+                    <div class="item-desc">Rich and full-bodied coffee</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Turkish Coffee</div>
+                    <div class="item-desc">Strong and deep flavor</div>
+                    <div class="item-price">$15</div>
+                </div>
+            </div>
+
+            <div class="menu-category">
+                <h2>Cold Coffee</h2>
+                <div class="menu-item">
+                    <div class="item-name">Iced Latte</div>
+                    <div class="item-desc">Cold espresso with milk and ice</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Cold Brew</div>
+                    <div class="item-desc">Slow steeped cold coffee</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Frappuccino</div>
+                    <div class="item-desc">Blended iced coffee with cream</div>
+                    <div class="item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-name">Iced Mocha</div>
+                    <div class="item-desc">Chocolate cold coffee</div>
+                    <div class="item-price">$15</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="images-section">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=150&q=80" alt="Hot Coffee" />
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=150&q=80" alt="Black Coffee" />
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=150&q=80" alt="Cold Coffee" />
+        </section>
+    </div>
+</body>
+</html>
